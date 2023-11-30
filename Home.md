@@ -10,19 +10,19 @@ In terms of Generative AI, ENMARCHA implement ENGENIA as a core component to hel
 
 ENGENIA help to process your data and make it available for your applications. The approach is to use RAG (Retrieval Augmented Generation) to help with the data processing and the data augmentation.
 
-[More info](./YourData.md)
+[More info](./YourData)
 
 ### Foundation models
 
 ENGENIA help using different LLM and implemente tools to help understand performance and help with the inference.
 
-[More info](./FoundationModels.md)
+[More info](./FoundationModels)
 
 ### AI Orchestration
 
 ENGENIA help with the orchestration of the different AI models and the different AI stacks. The idea is to use the Semantic Kernel to help with the orchestration of the different AI models. 
 
-[More info](./AIOrchestration.md)
+[More info](./AIOrchestration)
 
 ### Your Copilots
 
@@ -32,4 +32,4 @@ ENGENIA help with the implementation of the different Copilots. The idea is to u
 
 ENGENIA help with the extensibility of the different modules. The idea is to use the Plugin Extensibility to help with the extensibility of the different modules.
 
-[More info](./PluginExtensibility.md)
+[More info](./PluginExtensibility)
