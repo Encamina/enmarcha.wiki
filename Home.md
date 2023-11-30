@@ -28,6 +28,8 @@ ENGENIA help with the orchestration of the different AI models and the different
 
 ENGENIA help with the implementation of the different Copilots. The idea is to use the AI Orchestration to help with the orchestration of the different AI models and connect with Your Data to help with the data processing and the data augmentation.
 
+[More info](./YourCopilots)
+
 ### Plugin Extensibility
 
 ENGENIA help with the extensibility of the different modules. The idea is to use the Plugin Extensibility to help with the extensibility of the different modules.
