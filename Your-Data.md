@@ -17,11 +17,14 @@ ENGENIA help to process your data and make it available for your applications. T
 - Memory Connectors. Memory Connectors is a project that allows adding specific [IMemoryStore](https://github.com/microsoft/semantic-kernel/blob/76db027273371ea81e6db66afcb1d888cc53b459/dotnet/src/SemanticKernel.Abstractions/Memory/IMemoryStore.cs#L13) instances. [More info](https://github.com/Encamina/enmarcha/tree/main/src/Encamina.Enmarcha.SemanticKernel.Connectors.Memory/)
 
 ## Embedding
+> :warning: To be implemented. 
 
 ## Vector DB
+> :warning: To be implemented. 
 
 ## ACL
 > :warning: To be implemented. 
 ACL or Access Control List is a module to manage the access to the data at the knowleged data base. 
 
 ## Content Filtering
+> :warning: To be implemented. 
