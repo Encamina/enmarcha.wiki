@@ -9,6 +9,10 @@ ENGENIA help using different LLM and implemente tools to help understand perform
 ## LLMOps
 > :warning: To be implemented. 
 
+- Azure OpenAI. This project focuses on making it easier to use Azure OpenAI services to utilize the completion service. [More info](https://github.com/Encamina/enmarcha/tree/main/src/Encamina.Enmarcha.AI.OpenAI.Azure)
+
+
+
 ## Instrumentation
 > :warning: To be implemented. 
 
